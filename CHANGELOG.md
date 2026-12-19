@@ -1,5 +1,11 @@
 # Changelog
 
+## v8.3.0
+
+- Character story portraits and ten-language chapters.
+- Enhanced 2.5D scenery, drones, swarms and camera controls.
+
+
 ## v8.2.0
 
 - Anti-AFK escalation and three difficulty modes.

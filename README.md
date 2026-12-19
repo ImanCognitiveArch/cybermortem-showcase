@@ -1,51 +1,80 @@
 # CYBERMORTEM
 
-A browser-based cyberpunk survival experience with four survivors, five districts, adaptive procedural music and pixel-art combat.
+![Cyberpunk cover](assets/cover_art.png)
 
-## Project overview
+A browser survival roguelite about finding calm, connection and creative growth in a neon city. Its fictional story uses Maslow-inspired stages as a narrative device. The game makes no clinical or therapeutic efficacy claims.
 
-CYBERMORTEM explores how rhythmic interaction, feedback and focused attention can shape the experience of cognitive load. Its design draws inspiration from active meditation and human–AI interaction. These are design themes, not claims of clinical benefit or validated treatment.
-
-## Play & Distribution
-
-- [Play on itch.io](https://imancognitivearch.itch.io/cybermortem)
-- Poki — planned submission; link to be added if accepted.
+[Play on Itch.io](https://imancognitivearch.itch.io/cybermortem) · [Creator](https://github.com/ImanCognitiveArch/)
 
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.2.0**
+**v8.3.0** — Story portraits and ten-language chapters, 2.5D scenery, friendly supply drones, ten swarm patterns, smooth camera and zoom controls, and 40% fewer random egg and flower drops.
 
-- Anti-AFK escalation and three difficulty modes.
-- Timed Love Blooms, character affirmations and localized item HUD.
-- Character music with cinematic transitions and enhanced cyberpunk scenery.
-- Risk-reward rooms and improved rendering.
 <!-- release:end -->
 
-[Full changelog](CHANGELOG.md)
+See [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## Visual Showcase
 
-### Neon Slums · Titan
-![Titan in Neon Slums](screenshots/neon-slums-titan.webp)
+![Story evolution sheet](assets/story_evolution_sheet.png)
 
-### Neon Slums · Valkyrie
-![Valkyrie in Neon Slums](screenshots/neon-slums-valkyrie.webp)
+## Survivors
 
-### Bio-Lab 09
-![Bio-Lab gameplay](screenshots/bio-lab.webp)
+Each survivor has six chapters from crisis through safety, belonging, self-esteem, growth and self-actualization.
 
-### Sky-Rail Express
-![Sky-Rail battle](screenshots/sky-rail-battle.webp)
+### Titan-X
+
+![Titan-X evolution](assets/portraits/titan-evolution.webp)
+
+Armored survivor · physical resilience and piercing pulses
+
+1. In the dark alleys of Neon Slums, my metal arm was only a tool for survival. Today I learned that real strength lies in the will that masters anger, not in my fists.
+2. I passed through fear and chaos. Now I build safety in a calm mind rather than concrete walls.
+3. In the cold Bio-Lab I learned that even a cyborg needs connection to life and humanity to find meaning.
+4. On the suspended sky rails, I no longer fight to prove myself. I trust my inner worth and abilities.
+5. At the heart of the Data Core, old wounds became wisdom. My strength now protects life and serves the light.
+6. At the summit of Apex Tower I look toward the horizon with a quiet smile. I have reached self-actualization, strong, free, generous and joyful.
+
+### Valkyrie-09
+
+![Valkyrie-09 evolution](assets/portraits/valkyrie-evolution.webp)
+
+Agile sentinel · dodge and healing blooms
+
+1. Shadows of the past made me hide, but my inner neon never went dark. I am here to experience freedom.
+2. My speed is no longer an escape from danger. It is a conscious dance in the storm.
+3. Every neon flower I touch in this metal world reminds me that love is still alive.
+4. I forgave the past and accepted myself completely. My true beauty grows from this inner peace.
+5. My mind is light and my intuition awake. No system can contain a soul that has found itself.
+6. Above the city, wind moves through my hair and my heart overflows with love and laughter. I have found freedom and inner flourishing.
+
+### Old Man Chrome
+
+![Old Man Chrome evolution](assets/portraits/chrome-evolution.webp)
+
+Cyber veteran · precision and time-dilation aura
+
+1. For years I carried the weight of memories and battles. In this final struggle I seek peace with myself.
+2. In the city noise I found my inner silence, a calm no storm can break.
+3. The new generations still have hope. My wisdom is a bridge that keeps the light of life burning.
+4. Every wrinkle and metal piece in my body honors the path I walked with courage.
+5. When I stopped trying to control everything, time grew quiet in my hands and the world found new meaning.
+6. With a light heart, smiling eyes and a clear mind I stand at the summit. Life was a masterpiece, and I embrace it in full bloom.
+
+### Byte-Kid
+
+![Byte-Kid evolution](assets/portraits/bytekid-evolution.webp)
+
+Tech prodigy · magnetic collection and orbiting drones
+
+1. The outside world was full of complex, frightening code. I learned that curiosity and creativity can solve any puzzle.
+2. I no longer fear darkness. My drones and creative mind are my best companions on this adventure.
+3. I discovered that intelligence matters most when it spreads joy and hope through this digital world.
+4. I am not small. My ideas can break the greatest barriers and create new paths.
+5. Every fear became play and curiosity. My mind creates beauty like a free supercomputer.
+6. At the highest point of the tower I look at the bright world with a wide smile and excited eyes. I have reached the peak of creativity and growth!
 
 ## Architecture & Privacy-by-Design
 
-The game runs in a browser using HTML Canvas and JavaScript. Web Audio API synthesis produces the adaptive score and sound effects locally. Language preferences, unlocks and saved runs use browser localStorage.
-
-The game contains no analytics or player tracking. The optional creator feedback form sends the supplied message, optional name, language and game version to Supabase only when submitted. The database uses row-level security and permits anonymous inserts without public message reads. Network services may process ordinary connection metadata.
-
-## Controls
-
-WASD / arrow keys to move. Drag on touch screens. Attacks are automatic. Press Esc or MENU to pause.
-
-Created by [Iman Khorami](https://github.com/ImanCognitiveArch/).
+The game runs in the browser using Canvas and procedural Web Audio. Save data and preferences use localStorage. Creator feedback is sent directly to a configured Supabase endpoint with insert-only row-level security. No analytics are required for gameplay. The private source is maintained separately from this public showcase.
