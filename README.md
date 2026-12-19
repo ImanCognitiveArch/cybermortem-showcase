@@ -14,11 +14,12 @@ CYBERMORTEM explores how rhythmic interaction, feedback and focused attention ca
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.1.2**
+**v8.2.0**
 
-- Rare flowers and 50 randomized collectible effects.
-- Character abilities and stage reports.
-- Cinematic music and multilingual affirmations.
+- Anti-AFK escalation and three difficulty modes.
+- Timed Love Blooms, character affirmations and localized item HUD.
+- Character music with cinematic transitions and enhanced cyberpunk scenery.
+- Risk-reward rooms and improved rendering.
 <!-- release:end -->
 
 [Full changelog](CHANGELOG.md)

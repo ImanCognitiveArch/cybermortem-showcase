@@ -1,5 +1,12 @@
 # Changelog
 
+## v8.2.0
+
+- Anti-AFK escalation and three difficulty modes.
+- Timed Love Blooms, character affirmations and localized item HUD.
+- Character music with cinematic transitions and enhanced cyberpunk scenery.
+- Risk-reward rooms and improved rendering.
+
 ## v8.1.2
 
 - Rare flowers and 50 randomized collectible effects.
