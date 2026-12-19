@@ -16,9 +16,9 @@ CYBERMORTEM explores how rhythmic interaction, feedback and focused attention ca
 
 **v8.1.2**
 
-- Rare collectible flowers, 50 randomized pickup effects and character-specific abilities.
-- Stage reports with symbolic satisfaction charts and local save/resume.
-- Character themes, cinematic score transitions and multilingual affirmations.
+- Rare flowers and 50 randomized collectible effects.
+- Character abilities and stage reports.
+- Cinematic music and multilingual affirmations.
 <!-- release:end -->
 
 [Full changelog](CHANGELOG.md)

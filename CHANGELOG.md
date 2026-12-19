@@ -2,7 +2,7 @@
 
 ## v8.1.2
 
-- Rare flowers and randomized collectible effects.
+- Rare flowers and 50 randomized collectible effects.
 - Character abilities and stage reports.
 - Cinematic music and multilingual affirmations.
 
