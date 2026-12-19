@@ -2,9 +2,9 @@
 
 ## v8.3.0
 
-- Character story portraits and ten-language chapters.
-- Enhanced 2.5D scenery, drones, swarms and camera controls.
-
+- Six-part character stories in ten languages and new artwork.
+- Enhanced 2.5D scenery, friendly supply drones and ten swarm patterns.
+- Smooth camera, zoom and pinch controls; 40% fewer random egg and flower drops.
 
 ## v8.2.0
 
