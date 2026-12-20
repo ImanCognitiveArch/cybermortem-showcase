@@ -13,10 +13,10 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v9.1.0**
 
-- Seeded architectural layouts with varied chambers and accessible entrances.
-- Camera-aware scenery and off-screen enemy spawning.
-- Up to one minute of cleanup overtime.
-- Supply drones now traverse the visible city before leaving the screen.
+- Varied procedural rooms with accessible entrances.
+- Camera-aware enemy spawning and scenery.
+- Cleanup overtime of up to 60 seconds.
+- Supply drones cross the visible map before leaving.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

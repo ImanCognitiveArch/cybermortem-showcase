@@ -1,5 +1,12 @@
 # Changelog
 
+## v9.1.0
+
+- Varied procedural rooms with accessible entrances.
+- Camera-aware enemy spawning and scenery.
+- Cleanup overtime of up to 60 seconds.
+- Supply drones cross the visible map before leaving.
+
 ## v9.0.0
 
 - Final 30-second quiet cleanup phase with no new enemy spawns.
