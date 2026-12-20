@@ -9,12 +9,12 @@ A browser survival roguelite about finding calm, connection and creative growth 
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.4.0**
+**v8.5.0**
 
-- Wall-aware navigation, fairer Hard speed and boss cooldowns.
-- Fifty animated collectibles, fusion and five emergency power slots.
-- Wider camera deadzone, foot shadows and visible zoom controls.
-- Twenty character/district scores and timed 45-second cinematic music.
+- Clear HUD and illustrated emergency slots.
+- Enemy separation, blast impulses, camera-aware spawning and layered rooms.
+- Persistent graphics and audio settings, cinematic intro and lighting.
+- 100 shuffled localized affirmation combinations per character.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

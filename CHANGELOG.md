@@ -1,5 +1,12 @@
 # Changelog
 
+## v8.5.0
+
+- Clear HUD and illustrated emergency slots.
+- Enemy separation, blast impulses, camera-aware spawning and layered rooms.
+- Persistent graphics and audio settings, cinematic intro and lighting.
+- 100 shuffled localized affirmation combinations per character.
+
 ## v8.4.0
 
 - Wall-aware navigation, fairer Hard speed and boss cooldowns.
