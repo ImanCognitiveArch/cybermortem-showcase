@@ -1,5 +1,11 @@
 # Changelog
 
+## v8.8.0
+
+- Independent procedural music replaces MIDI-derived playback.
+- District and character arrangements change tempo, harmony and instrumentation throughout play.
+- Responsive main menu fits the viewport without vertical scrolling.
+
 ## v8.7.0
 
 - Guaranteed sanctuary blooms and a sixth healing slot with a gentle breath cue.
