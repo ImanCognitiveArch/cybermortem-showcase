@@ -13,9 +13,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v9.0.0**
 
-- A quiet final 30-second cleanup phase with no new enemy spawns.
-- Warm wind-down music and a gentle victory transition.
-- Finish early by clearing remaining enemies, or complete when the clock expires.
+- Final 30-second quiet cleanup phase with no new enemy spawns.
+- Warm wind-down music and gentle victory transition.
+- Early completion when the remaining enemies are cleared.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

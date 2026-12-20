@@ -1,5 +1,11 @@
 # Changelog
 
+## v9.0.0
+
+- Final 30-second quiet cleanup phase with no new enemy spawns.
+- Warm wind-down music and gentle victory transition.
+- Early completion when the remaining enemies are cleared.
+
 ## v8.9.0
 
 - Fifteen-minute district countdowns and animated completion reports.
