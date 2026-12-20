@@ -13,10 +13,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v8.9.0**
 
-- Fifteen-minute district countdowns, character introductions and animated completion reports.
-- Local district records, medal shelves and exploration-based scoring.
-- Rarer blooms, three-charge flower storage and world-space drone support.
-- Six collectible particle families and removal of the hidden-item guide.
+- Fifteen-minute district countdowns and animated completion reports.
+- Local records, medal shelves and exploration scoring.
+- Rare sanctuary blooms, drone support and six particle families.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

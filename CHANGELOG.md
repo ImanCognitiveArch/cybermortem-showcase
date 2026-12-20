@@ -1,5 +1,11 @@
 # Changelog
 
+## v8.9.0
+
+- Fifteen-minute district countdowns and animated completion reports.
+- Local records, medal shelves and exploration scoring.
+- Rare sanctuary blooms, drone support and six particle families.
+
 ## v8.8.0
 
 - Independent procedural music replaces MIDI-derived playback.
