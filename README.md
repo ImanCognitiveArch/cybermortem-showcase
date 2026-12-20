@@ -81,3 +81,12 @@ Tech prodigy · magnetic collection and orbiting drones
 ## Architecture & Privacy-by-Design
 
 The game runs in the browser using Canvas and procedural Web Audio. Save data and preferences use localStorage. Creator feedback is sent directly to a configured Supabase endpoint with insert-only row-level security. No analytics are required for gameplay. The private source is maintained separately from this public showcase.
+
+## Gameplay improvements v8.4.0
+
+- Shared wall-aware navigation, fairer Hard speed and boss attack cooldowns.
+- Three active pickups maximum, 50 animated collectibles, fusion and five emergency slots charged by XP crystals.
+- Wider camera deadzone, foot shadows and accessible zoom controls.
+- Twenty character/district scores, with a 45-second cinematic every 2-4 minutes.
+
+![Animated collectible atlas](assets/easter_eggs_50_anim.png)
