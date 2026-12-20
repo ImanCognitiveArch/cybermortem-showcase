@@ -11,11 +11,12 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v9.0.0**
+**v9.1.0**
 
-- Final 30-second quiet cleanup phase with no new enemy spawns.
-- Warm wind-down music and gentle victory transition.
-- Early completion when the remaining enemies are cleared.
+- Seeded architectural layouts with varied chambers and accessible entrances.
+- Camera-aware scenery and off-screen enemy spawning.
+- Up to one minute of cleanup overtime.
+- Supply drones now traverse the visible city before leaving the screen.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
