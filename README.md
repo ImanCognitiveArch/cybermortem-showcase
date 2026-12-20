@@ -11,11 +11,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.9.0**
+**v9.0.0**
 
-- Fifteen-minute district countdowns and animated completion reports.
-- Local records, medal shelves and exploration scoring.
-- Rare sanctuary blooms, drone support and six particle families.
+- A quiet final 30-second cleanup phase with no new enemy spawns.
+- Warm wind-down music and a gentle victory transition.
+- Finish early by clearing remaining enemies, or complete when the clock expires.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
@@ -62,3 +62,62 @@ A curious young technologist exploring the city through creativity.
 ## Architecture & Privacy-by-Design
 
 The browser uses Canvas and procedural Web Audio. Saves and preferences stay in localStorage. Optional creator feedback is sent to a configured Supabase endpoint with insert-only row-level security. Gameplay does not require analytics. This showcase contains preview artwork only; the full asset sheets and game source are private.
+
+
+<!-- collectibles:start -->
+## Collectible Gallery
+
+| Icon | Egg name |
+|---|---|
+| ![Collectible 1](assets/collectibles/egg-01.png) | Chain spark |
+| ![Collectible 2](assets/collectibles/egg-02.png) | Fire ring |
+| ![Collectible 3](assets/collectibles/egg-03.png) | Smoke veil |
+| ![Collectible 4](assets/collectibles/egg-04.png) | Radial burst |
+| ![Collectible 5](assets/collectibles/egg-05.png) | Gravity well |
+| ![Collectible 6](assets/collectibles/egg-06.png) | Echo swarm |
+| ![Collectible 7](assets/collectibles/egg-07.png) | Mirror steps |
+| ![Collectible 8](assets/collectibles/egg-08.png) | Camera drift |
+| ![Collectible 9](assets/collectibles/egg-09.png) | Inverse neon |
+| ![Collectible 10](assets/collectibles/egg-10.png) | Retreat protocol |
+| ![Collectible 11](assets/collectibles/egg-11.png) | Overdrive enemies |
+| ![Collectible 12](assets/collectibles/egg-12.png) | Slow motion |
+| ![Collectible 13](assets/collectibles/egg-13.png) | Frozen field |
+| ![Collectible 14](assets/collectibles/egg-14.png) | Coin conversion |
+| ![Collectible 15](assets/collectibles/egg-15.png) | Repair pulse |
+| ![Collectible 16](assets/collectibles/egg-16.png) | Energy refill |
+| ![Collectible 17](assets/collectibles/egg-17.png) | Time pocket |
+| ![Collectible 18](assets/collectibles/egg-18.png) | Bright nova |
+| ![Collectible 19](assets/collectibles/egg-19.png) | Lucky credits |
+| ![Collectible 20](assets/collectibles/egg-20.png) | Magnetic tide |
+| ![Collectible 21](assets/collectibles/egg-21.png) | Prism vision |
+| ![Collectible 22](assets/collectibles/egg-22.png) | Phantom trail |
+| ![Collectible 23](assets/collectibles/egg-23.png) | Pulse cascade |
+| ![Collectible 24](assets/collectibles/egg-24.png) | Gravity ripple |
+| ![Collectible 25](assets/collectibles/egg-25.png) | Quiet field |
+| ![Collectible 26](assets/collectibles/egg-26.png) | Turbo stride |
+| ![Collectible 27](assets/collectibles/egg-27.png) | Phase shield |
+| ![Collectible 28](assets/collectibles/egg-28.png) | Crystal repair |
+| ![Collectible 29](assets/collectibles/egg-29.png) | Data dividend |
+| ![Collectible 30](assets/collectibles/egg-30.png) | Static storm |
+| ![Collectible 31](assets/collectibles/egg-31.png) | Temporal drift |
+| ![Collectible 32](assets/collectibles/egg-32.png) | Reversed horizon |
+| ![Collectible 33](assets/collectibles/egg-33.png) | Signal tremor |
+| ![Collectible 34](assets/collectibles/egg-34.png) | Ghost network |
+| ![Collectible 35](assets/collectibles/egg-35.png) | Neon negative |
+| ![Collectible 36](assets/collectibles/egg-36.png) | Repulsion field |
+| ![Collectible 37](assets/collectibles/egg-37.png) | Enemy rush |
+| ![Collectible 38](assets/collectibles/egg-38.png) | Gold signal |
+| ![Collectible 39](assets/collectibles/egg-39.png) | Pulse bloom |
+| ![Collectible 40](assets/collectibles/egg-40.png) | Orbit well |
+| ![Collectible 41](assets/collectibles/egg-41.png) | Magnet bloom |
+| ![Collectible 42](assets/collectibles/egg-42.png) | Vital light |
+| ![Collectible 43](assets/collectibles/egg-43.png) | Rush current |
+| ![Collectible 44](assets/collectibles/egg-44.png) | Shield lattice |
+| ![Collectible 45](assets/collectibles/egg-45.png) | Frozen moment |
+| ![Collectible 46](assets/collectibles/egg-46.png) | Spectral doubles |
+| ![Collectible 47](assets/collectibles/egg-47.png) | Signal harvest |
+| ![Collectible 48](assets/collectibles/egg-48.png) | Nova cascade |
+| ![Collectible 49](assets/collectibles/egg-49.png) | Distant mirror |
+| ![Collectible 50](assets/collectibles/egg-50.png) | Deep gravity |
+
+<!-- collectibles:end -->
