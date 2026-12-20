@@ -1,5 +1,11 @@
 # Changelog
 
+## v8.7.0
+
+- Guaranteed sanctuary blooms and a sixth healing slot with a gentle breath cue.
+- Five district sound profiles and lightweight score-driven synthesis.
+- Distinct collectible sounds and mass-weighted enemy separation.
+
 ## v8.6.0
 
 - Reliable character portraits and directly cropped story artwork.
