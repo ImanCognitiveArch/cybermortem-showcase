@@ -11,11 +11,12 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.8.0**
+**v8.9.0**
 
-- Independent procedural music replaces MIDI-derived playback.
-- District and character arrangements change tempo, harmony and instrumentation throughout play.
-- Responsive main menu fits the viewport without vertical scrolling.
+- Fifteen-minute district countdowns, character introductions and animated completion reports.
+- Local district records, medal shelves and exploration-based scoring.
+- Rarer blooms, three-charge flower storage and world-space drone support.
+- Six collectible particle families and removal of the hidden-item guide.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
