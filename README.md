@@ -9,11 +9,12 @@ A browser survival roguelite about finding calm, connection and creative growth 
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.3.0**
+**v8.4.0**
 
-- Six-part character stories in ten languages and new artwork.
-- Enhanced 2.5D scenery, friendly supply drones and ten swarm patterns.
-- Smooth camera, zoom and pinch controls; 40% fewer random egg and flower drops.
+- Wall-aware navigation, fairer Hard speed and boss cooldowns.
+- Fifty animated collectibles, fusion and five emergency power slots.
+- Wider camera deadzone, foot shadows and visible zoom controls.
+- Twenty character/district scores and timed 45-second cinematic music.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

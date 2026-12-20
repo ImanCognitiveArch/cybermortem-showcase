@@ -1,5 +1,12 @@
 # Changelog
 
+## v8.4.0
+
+- Wall-aware navigation, fairer Hard speed and boss cooldowns.
+- Fifty animated collectibles, fusion and five emergency power slots.
+- Wider camera deadzone, foot shadows and visible zoom controls.
+- Twenty character/district scores and timed 45-second cinematic music.
+
 ## v8.3.0
 
 - Six-part character stories in ten languages and new artwork.
