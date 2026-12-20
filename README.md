@@ -91,3 +91,10 @@ The game runs in the browser using Canvas and procedural Web Audio. Save data an
 - Twenty character/district scores, with a 45-second cinematic every 2-4 minutes.
 
 ![Animated collectible atlas](assets/easter_eggs_50_anim.png)
+
+## Gameplay improvements v8.5.0
+
+- Readable HUD and illustrated emergency power slots.
+- Enemy separation and blast impulses, camera-aware spawning and layered district rooms.
+- Persistent graphics and audio options, additive lighting and a cinematic cover splash with an original jingle.
+- One hundred shuffled localized affirmation combinations per character, without repeats within a deck.
