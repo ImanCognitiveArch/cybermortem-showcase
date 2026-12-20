@@ -11,12 +11,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.6.0**
+**v8.7.0**
 
-- Reliable character portraits and directly cropped story artwork.
-- Original title art, a reverberant opening signature and four cinematic music eras.
-- Seeded room layouts, district previews and a localized exit screen.
-- Complete localized affirmation banks with persistent shuffle decks.
+- Guaranteed sanctuary blooms and a sixth healing slot with a gentle breath cue.
+- Five district sound profiles and lightweight score-driven synthesis.
+- Distinct collectible sounds and mass-weighted enemy separation.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
