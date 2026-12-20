@@ -11,11 +11,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v8.7.0**
+**v8.8.0**
 
-- Guaranteed sanctuary blooms and a sixth healing slot with a gentle breath cue.
-- Five district sound profiles and lightweight score-driven synthesis.
-- Distinct collectible sounds and mass-weighted enemy separation.
+- Independent procedural music replaces MIDI-derived playback.
+- District and character arrangements change tempo, harmony and instrumentation throughout play.
+- Responsive main menu fits the viewport without vertical scrolling.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
