@@ -1,5 +1,12 @@
 # Changelog
 
+## v8.6.0
+
+- Reliable character portraits and directly cropped story artwork.
+- Original title art, a reverberant opening signature and four cinematic music eras.
+- Seeded room layouts, district previews and a localized exit screen.
+- Complete localized affirmation banks with persistent shuffle decks.
+
 ## v8.5.0
 
 - Clear HUD and illustrated emergency slots.

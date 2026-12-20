@@ -15,8 +15,8 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 - Reliable character portraits and directly cropped story artwork.
 - Original title art, a reverberant opening signature and four cinematic music eras.
-- Seeded room layouts, district previews and a compact options menu.
-- Spoiler-free survivor introductions and a complete localized affirmation bank.
+- Seeded room layouts, district previews and a localized exit screen.
+- Complete localized affirmation banks with persistent shuffle decks.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
