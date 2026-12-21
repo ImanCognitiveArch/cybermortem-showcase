@@ -21,6 +21,13 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
 
+## Distribution Status
+
+- **Itch.io â€” LIVE:** [Play v9.1.0](https://imancognitivearch.itch.io/cybermortem).
+- **Poki for Developers â€” SUBMITTED / UNDER REVIEW:** Initial review requested.
+- **Launch campaign â€” PUBLISHED:** Official X introduction with a 30-second gameplay video.
+
+See [Distribution log](DISTRIBUTION_LOG.md) for details.
 ## Survivors
 
 ### Titan-X
