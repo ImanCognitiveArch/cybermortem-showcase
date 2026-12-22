@@ -1,5 +1,9 @@
 # Distribution log
 
+## v10.0.0 - prepared
+
+The Itch package and isolated Poki build are prepared. Store publication and platform approval remain pending.
+
 ## Itch.io Â· LIVE
 
 [Play CYBERMORTEM v9.1.0](https://imancognitivearch.itch.io/cybermortem)

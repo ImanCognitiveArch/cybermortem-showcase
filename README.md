@@ -11,23 +11,22 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v9.1.0**
+**v10.0.0**
 
-- Varied procedural rooms with accessible entrances.
-- Camera-aware enemy spawning and scenery.
-- Cleanup overtime of up to 60 seconds.
-- Supply drones cross the visible map before leaving.
+- Neo-Eden narrative and responsive, letterboxed menus.
+- District artwork, screen-space HUD, PWA settings and mobile installation support.
+- UFO encounters, compact stage reports and a 100-trophy score archive.
+- Seven-layer procedural audio with district and phase mixing.
+- Separate Itch and Poki distributions.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
 
 ## Distribution Status
 
-- **Itch.io â€” LIVE:** [Play v9.1.0](https://imancognitivearch.itch.io/cybermortem).
-- **Poki for Developers â€” SUBMITTED / UNDER REVIEW:** Initial review requested.
-- **Launch campaign â€” PUBLISHED:** Official X introduction with a 30-second gameplay video.
+- **Itch.io:** [Play the published game](https://imancognitivearch.itch.io/cybermortem). The v10 package is prepared for upload.
+- **Poki:** v10 build prepared for platform review. Earlier submission details are recorded in the distribution log.
 
-See [Distribution log](DISTRIBUTION_LOG.md) for details.
 ## Survivors
 
 ### Titan-X

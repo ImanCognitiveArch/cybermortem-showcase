@@ -1,5 +1,13 @@
 # Changelog
 
+## v10.0.0
+
+- Neo-Eden narrative and responsive, letterboxed menus.
+- District artwork, screen-space HUD, PWA settings and mobile installation support.
+- UFO encounters, compact stage reports and a 100-trophy score archive.
+- Seven-layer procedural audio with district and phase mixing.
+- Separate Itch and Poki distributions.
+
 ## v9.1.0
 
 - Varied procedural rooms with accessible entrances.
