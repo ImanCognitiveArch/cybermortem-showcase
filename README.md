@@ -11,11 +11,12 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v12.0.0**
+**v13.0.0**
 
-- Animated character cards, refreshed district and enemy visuals.
-- Neon loading, refined HUD and localized module guidance.
-- Revised medals, performance trophies and a Neo-Eden sunset exit scene.
+- Refined splash, character and district cards, and clearer audio and video settings.
+- Frame-based character and enemy animation, combat waves, and improved room navigation.
+- Single-tap power slots, timed alchemy combinations, and localized interface updates.
+- A refreshed exit experience and separate Itch.io and Poki builds.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
