@@ -11,9 +11,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v11.0.0**
+**v12.0.0**
 
-Version 11.0.0 adds responsive touch controls, animated character selection, redesigned trophies, rotating UFO encounters, a final-wave cinematic, a 15-minute performance timeline, and localized character-specific exit reflections.
+- Animated character cards, refreshed district and enemy visuals.
+- Neon loading, refined HUD and localized module guidance.
+- Revised medals, performance trophies and a Neo-Eden sunset exit scene.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

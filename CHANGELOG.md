@@ -1,5 +1,11 @@
 # Changelog
 
+## v12.0.0
+
+- Animated character cards, refreshed district and enemy visuals.
+- Neon loading, refined HUD and localized module guidance.
+- Revised medals, performance trophies and a Neo-Eden sunset exit scene.
+
 ## v11.0.0
 
 Version 11.0.0 adds responsive touch controls, animated character selection, redesigned trophies, rotating UFO encounters, a final-wave cinematic, a 15-minute performance timeline, and localized character-specific exit reflections.
