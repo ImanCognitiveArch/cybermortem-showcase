@@ -11,13 +11,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v10.0.0**
+**v11.0.0**
 
-- Neo-Eden narrative and responsive, letterboxed menus.
-- District artwork, screen-space HUD, PWA settings and mobile installation support.
-- UFO encounters, compact stage reports and a 100-trophy score archive.
-- Seven-layer procedural audio with district and phase mixing.
-- Separate Itch and Poki distributions.
+Version 11.0.0 adds responsive touch controls, animated character selection, redesigned trophies, rotating UFO encounters, a final-wave cinematic, a 15-minute performance timeline, and localized character-specific exit reflections.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

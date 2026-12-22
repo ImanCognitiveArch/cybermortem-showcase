@@ -1,5 +1,9 @@
 # Changelog
 
+## v11.0.0
+
+Version 11.0.0 adds responsive touch controls, animated character selection, redesigned trophies, rotating UFO encounters, a final-wave cinematic, a 15-minute performance timeline, and localized character-specific exit reflections.
+
 ## v10.0.0
 
 - Neo-Eden narrative and responsive, letterboxed menus.
