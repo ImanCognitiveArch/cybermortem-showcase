@@ -1,5 +1,11 @@
 # Changelog
 
+## v15.4.0
+
+- Distinct family arrangements across 430 procedural scores.
+- Restored aerial encounters and player-facing enemies.
+- Screen-space power slots and cleaner combat text.
+
 ## v15.3.0
 
 - Adaptive rotation across 430 procedural scores with smooth beat-aligned transitions.

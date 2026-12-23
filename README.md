@@ -36,11 +36,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v15.3.0**
+**v15.4.0**
 
-- 430 character-driven procedural arrangements with beat-aligned transitions.
-- New character and enemy art, distinct enemy tactics, and returning aerial encounters.
-- Refined HUD spacing and a longer sunset farewell.
+- Distinct family arrangements across 430 procedural scores.
+- Restored aerial encounters and player-facing enemies.
+- Screen-space power slots and cleaner combat text.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
