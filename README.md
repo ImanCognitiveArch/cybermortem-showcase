@@ -4,6 +4,32 @@
 
 **Cognitive Sanctuary & Active Meditation Architecture**
 
+<!-- gallery-1521:start -->
+## Neo-Eden · Version 15.2.1
+
+![Neo-Eden combat preview](assets/showcase/02-combat.webp)
+
+### Field gallery
+
+| Character | Character | Character | Character |
+| --- | --- | --- | --- |
+| ![Titan-X](assets/showcase/titan.webp) | ![Valkyrie-09](assets/showcase/valkyrie.webp) | ![Old Man Chrome](assets/showcase/chrome.webp) | ![Byte-Kid](assets/showcase/byte-kid.webp) |
+| Titan-X | Valkyrie-09 | Old Man Chrome | Byte-Kid |
+
+| Menu | Tactical choices |
+| --- | --- |
+| ![Character selection](assets/showcase/01-menu.webp) | ![Module selection](assets/showcase/03-modules.webp) |
+
+![Enemy walk, run and sprint preview](assets/showcase/enemy-gaits.gif)
+
+![Sunset in Neo-Eden](assets/showcase/sunset.webp)
+
+Four survivors bring distinct musical identities to Neo-Eden. The updated score adds a winter soundscape and a neon Tokyo-inspired suite for Valkyrie-09. Enemy locomotion now follows movement speed. Gallery gameplay and module images are in-engine previews captured in a staged test session.
+
+[Play CYBERMORTEM on Itch.io](https://imancognitivearch.itch.io/cybermortem)
+<!-- gallery-1521:end -->
+
+
 A browser survival roguelite set in five neon districts. Choose a survivor, navigate changing rooms, and explore a fictional journey inspired by psychological ideas about attention, connection and growth. The game makes no clinical efficacy claims.
 
 [Play on Itch.io](https://imancognitivearch.itch.io/cybermortem) · [Creator](https://github.com/ImanCognitiveArch/)
@@ -13,10 +39,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v15.2.1**
 
-- 430 procedural music arrangements with four distinct character motifs.
-- Valkyrie-09 gains 20 magical winter and 10 Neo-Tokyo-inspired arrangements.
-- Speed-synced enemy walk, run and sprint cycles, and calmer character animation timing as districts unlock.
-- Refined affirmation spacing and an eight-second desktop sunset exit.
+- 430 procedural arrangements, including magical winter and Neo-Tokyo suites.
+- Speed-synced enemy locomotion and calmer character timing.
+- Improved HUD spacing and an eight-second desktop sunset exit.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
