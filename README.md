@@ -37,11 +37,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v15.2.1**
+**v15.3.0**
 
-- 430 procedural arrangements, including magical winter and Neo-Tokyo suites.
-- Speed-synced enemy locomotion and calmer character timing.
-- Improved HUD spacing and an eight-second desktop sunset exit.
+- Adaptive rotation across 430 procedural scores with smooth beat-aligned transitions.
+- New character and enemy animation art, Phase Stalkers and Aegis Projectors.
+- Restored aerial encounters and refined HUD spacing.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

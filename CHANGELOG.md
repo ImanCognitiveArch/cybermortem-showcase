@@ -1,5 +1,11 @@
 # Changelog
 
+## v15.3.0
+
+- Adaptive rotation across 430 procedural scores with smooth beat-aligned transitions.
+- New character and enemy animation art, Phase Stalkers and Aegis Projectors.
+- Restored aerial encounters and refined HUD spacing.
+
 ## v15.2.1
 
 - 430 procedural music arrangements with four distinct character motifs.
