@@ -4,31 +4,23 @@
 
 **Cognitive Sanctuary & Active Meditation Architecture**
 
-<!-- gallery-1540:start -->
-## Neo-Eden Â· Version 15.4.0
+<!-- gallery-1550:start -->
+## Neo-Eden · Version 15.5.0
 
-![Neo-Eden combat world preview](assets/showcase/combat-world-1540.webp)
+![Neo-Eden city districts](assets/showcase/city-preview-1550.webp)
 
-*In-engine world view, staged for the gallery.*
+### District guardians
 
-### Meet the survivors
+![Guardian strike sequences](assets/showcase/guardians-preview-1550.webp)
 
-| Titan-X | Valkyrie-09 | Old Man Chrome | Byte-Kid |
-| --- | --- | --- | --- |
-| ![Titan-X](assets/showcase/titan.webp) | ![Valkyrie-09](assets/showcase/valkyrie.webp) | ![Old Man Chrome](assets/showcase/chrome.webp) | ![Byte-Kid](assets/showcase/byte-kid.webp) |
+### CYBERMORTEM Music Studio
 
-| Character selection | Tactical modules |
-| --- | --- |
-| ![Menu](assets/showcase/01-menu.webp) | ![Modules](assets/showcase/03-modules.webp) |
+![Music Studio interface illustration](assets/showcase/studio-illustration-1550.webp)
 
-![Enemy gait preview](assets/showcase/enemy-gaits.gif)
-
-![Sunset above Neo-Eden](assets/showcase/sunset.webp)
-
-Four survivors navigate a neon metropolis shaped by memory and choice. Explore with distinct character themes, face varied hostile units, and watch the sky for passing craft. The gallery includes staged in-engine previews.
+City and guardian artwork previews. The studio image illustrates the available controls.
 
 [Play on Itch.io](https://imancognitivearch.itch.io/cybermortem)
-<!-- gallery-1540:end -->
+<!-- gallery-1550:end -->
 
 
 A browser survival roguelite set in five neon districts. Choose a survivor, navigate changing rooms, and explore a fictional journey inspired by psychological ideas about attention, connection and growth. The game makes no clinical efficacy claims.
@@ -40,9 +32,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v15.5.0**
 
-- Five isometric city districts and animated guardian strikes.
-- Five-section procedural music and a player-facing Music Studio.
-- New medal thresholds, score timestamps and contextual affirmations.
+- New isometric district artwork and animated guardian strikes.
+- Five-section procedural compositions and a playable Music Studio.
+- Updated medal thresholds, timestamped score history and contextual affirmations.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
