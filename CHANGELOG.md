@@ -1,5 +1,11 @@
 # Changelog
 
+## v15.5.0
+
+- Five isometric city districts and animated guardian strikes.
+- Five-section procedural music and a player-facing Music Studio.
+- New medal thresholds, score timestamps and contextual affirmations.
+
 ## v15.4.0
 
 - Distinct family arrangements across 430 procedural scores.

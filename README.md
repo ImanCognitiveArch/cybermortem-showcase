@@ -38,11 +38,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v15.4.0**
+**v15.5.0**
 
-- 430 procedural scores with distinct family instrumentation, bass and drum grooves.
-- Restored aerial encounters and player-facing enemy sprites.
-- Screen-space power slots, cleaner combat text, and smooth UFO audio fades.
+- Five isometric city districts and animated guardian strikes.
+- Five-section procedural music and a player-facing Music Studio.
+- New medal thresholds, score timestamps and contextual affirmations.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
