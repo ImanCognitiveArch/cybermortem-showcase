@@ -4,10 +4,12 @@
 
 **Cognitive Sanctuary & Active Meditation Architecture**
 
-<!-- gallery-1530:start -->
-## Neo-Eden · Version 15.3.0
+<!-- gallery-1540:start -->
+## Neo-Eden Â· Version 15.4.0
 
-![Neo-Eden combat preview](assets/showcase/02-combat.webp)
+![Neo-Eden combat world preview](assets/showcase/combat-world-1540.webp)
+
+*In-engine world view, staged for the gallery.*
 
 ### Meet the survivors
 
@@ -26,7 +28,7 @@
 Four survivors navigate a neon metropolis shaped by memory and choice. Explore with distinct character themes, face varied hostile units, and watch the sky for passing craft. The gallery includes staged in-engine previews.
 
 [Play on Itch.io](https://imancognitivearch.itch.io/cybermortem)
-<!-- gallery-1530:end -->
+<!-- gallery-1540:end -->
 
 
 A browser survival roguelite set in five neon districts. Choose a survivor, navigate changing rooms, and explore a fictional journey inspired by psychological ideas about attention, connection and growth. The game makes no clinical efficacy claims.
@@ -38,9 +40,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v15.4.0**
 
-- Distinct family arrangements across 430 procedural scores.
-- Restored aerial encounters and player-facing enemies.
-- Screen-space power slots and cleaner combat text.
+- 430 procedural scores with distinct family instrumentation, bass and drum grooves.
+- Restored aerial encounters and player-facing enemy sprites.
+- Screen-space power slots, cleaner combat text, and smooth UFO audio fades.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
