@@ -1,5 +1,12 @@
 # Changelog
 
+## v15.2.1
+
+- 430 procedural music arrangements with four distinct character motifs.
+- Valkyrie-09 gains 20 magical winter and 10 Neo-Tokyo-inspired arrangements.
+- Speed-synced enemy walk, run and sprint cycles, and calmer character animation timing as districts unlock.
+- Refined affirmation spacing and an eight-second desktop sunset exit.
+
 ## v15.0.0
 
 - Sequential character gestures with independent breathing cycles and shared neutral anchors.

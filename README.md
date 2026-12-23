@@ -11,12 +11,12 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v15.0.0**
+**v15.2.1**
 
-- Sequential character gestures with independent breathing cycles and shared neutral anchors.
-- Solid Neo-Eden city landmarks and clearer character gameplay descriptions in ten languages.
-- Cleaner menu composition and a four-second desktop exit screen.
-- Updated Itch.io and isolated Poki distributions.
+- 430 procedural music arrangements with four distinct character motifs.
+- Valkyrie-09 gains 20 magical winter and 10 Neo-Tokyo-inspired arrangements.
+- Speed-synced enemy walk, run and sprint cycles, and calmer character animation timing as districts unlock.
+- Refined affirmation spacing and an eight-second desktop sunset exit.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
