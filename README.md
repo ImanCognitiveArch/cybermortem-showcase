@@ -4,30 +4,29 @@
 
 **Cognitive Sanctuary & Active Meditation Architecture**
 
-<!-- gallery-1521:start -->
-## Neo-Eden · Version 15.2.1
+<!-- gallery-1530:start -->
+## Neo-Eden · Version 15.3.0
 
 ![Neo-Eden combat preview](assets/showcase/02-combat.webp)
 
-### Field gallery
+### Meet the survivors
 
-| Character | Character | Character | Character |
+| Titan-X | Valkyrie-09 | Old Man Chrome | Byte-Kid |
 | --- | --- | --- | --- |
 | ![Titan-X](assets/showcase/titan.webp) | ![Valkyrie-09](assets/showcase/valkyrie.webp) | ![Old Man Chrome](assets/showcase/chrome.webp) | ![Byte-Kid](assets/showcase/byte-kid.webp) |
-| Titan-X | Valkyrie-09 | Old Man Chrome | Byte-Kid |
 
-| Menu | Tactical choices |
+| Character selection | Tactical modules |
 | --- | --- |
-| ![Character selection](assets/showcase/01-menu.webp) | ![Module selection](assets/showcase/03-modules.webp) |
+| ![Menu](assets/showcase/01-menu.webp) | ![Modules](assets/showcase/03-modules.webp) |
 
-![Enemy walk, run and sprint preview](assets/showcase/enemy-gaits.gif)
+![Enemy gait preview](assets/showcase/enemy-gaits.gif)
 
-![Sunset in Neo-Eden](assets/showcase/sunset.webp)
+![Sunset above Neo-Eden](assets/showcase/sunset.webp)
 
-Four survivors bring distinct musical identities to Neo-Eden. The updated score adds a winter soundscape and a neon Tokyo-inspired suite for Valkyrie-09. Enemy locomotion now follows movement speed. Gallery gameplay and module images are in-engine previews captured in a staged test session.
+Four survivors navigate a neon metropolis shaped by memory and choice. Explore with distinct character themes, face varied hostile units, and watch the sky for passing craft. The gallery includes staged in-engine previews.
 
-[Play CYBERMORTEM on Itch.io](https://imancognitivearch.itch.io/cybermortem)
-<!-- gallery-1521:end -->
+[Play on Itch.io](https://imancognitivearch.itch.io/cybermortem)
+<!-- gallery-1530:end -->
 
 
 A browser survival roguelite set in five neon districts. Choose a survivor, navigate changing rooms, and explore a fictional journey inspired by psychological ideas about attention, connection and growth. The game makes no clinical efficacy claims.
@@ -39,9 +38,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v15.3.0**
 
-- Adaptive rotation across 430 procedural scores with smooth beat-aligned transitions.
-- New character and enemy animation art, Phase Stalkers and Aegis Projectors.
-- Restored aerial encounters and refined HUD spacing.
+- 430 character-driven procedural arrangements with beat-aligned transitions.
+- New character and enemy art, distinct enemy tactics, and returning aerial encounters.
+- Refined HUD spacing and a longer sunset farewell.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
