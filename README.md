@@ -11,12 +11,12 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v13.0.0**
+**v14.0.0**
 
-- Refined splash, character and district cards, and clearer audio and video settings.
-- Frame-based character and enemy animation, combat waves, and improved room navigation.
-- Single-tap power slots, timed alchemy combinations, and localized interface updates.
-- A refreshed exit experience and separate Itch.io and Poki builds.
+- Clean pixel-art character animation with independent breathing and gesture cycles.
+- Five new widescreen district illustrations and a hundred environmental props.
+- Tactical previews for all eight modules and a more compact, edge-aligned HUD.
+- Updated Itch.io and isolated Poki builds.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

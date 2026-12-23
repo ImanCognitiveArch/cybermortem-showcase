@@ -1,5 +1,12 @@
 # Changelog
 
+## v14.0.0
+
+- Clean pixel-art character animation with independent breathing and gesture cycles.
+- Five new widescreen district illustrations and a hundred environmental props.
+- Tactical previews for all eight modules and a more compact, edge-aligned HUD.
+- Updated Itch.io and isolated Poki builds.
+
 ## v13.0.0
 
 - Refined splash, character and district cards, and clearer audio and video settings.
