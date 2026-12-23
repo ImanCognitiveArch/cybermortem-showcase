@@ -1,5 +1,12 @@
 # Changelog
 
+## v15.0.0
+
+- Sequential character gestures with independent breathing cycles and shared neutral anchors.
+- Solid Neo-Eden city landmarks and clearer character gameplay descriptions in ten languages.
+- Cleaner menu composition and a four-second desktop exit screen.
+- Updated Itch.io and isolated Poki distributions.
+
 ## v14.0.0
 
 - Clean pixel-art character animation with independent breathing and gesture cycles.
