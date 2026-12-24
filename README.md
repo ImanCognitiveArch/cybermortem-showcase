@@ -69,11 +69,12 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v15.5.0**
+**v16.1.0**
 
-- New isometric district artwork and animated guardian strikes.
-- Five-section procedural compositions and a playable Music Studio.
-- Updated medal thresholds, timestamped score history and contextual affirmations.
+- Consolidated startup into a single progress loader and limited the Audio Signature to the initial entry.
+- Added tactile Web Audio feedback for character and district selection and launch confirmation.
+- Refined character animation playback and enemy presentation across desktop and mobile.
+- Improved contrast and presentation for the city, enemy roster, and defeat screen.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
