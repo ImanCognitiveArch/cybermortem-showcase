@@ -1,5 +1,9 @@
 # Changelog
 
+## v16.3.0
+
+Hard mode now strengthens enemies without multiplying population; simultaneous enemies are capped at 90 on mobile and 130 on desktop. Normal mode opens with a six-enemy wave. The duplicate intro loading bar is removed, and guardian sprite sheets drive boss rendering and sword strikes. Thirty localized defeat reflections remain active.
+
 ## v16.2.0
 
 Version 16.2.0 adds 30 randomized defeat reflections in every supported language, fixes menu audio routing, starts the selected character theme after audio activation, restores tactile menu feedback, and preloads the Neo-Eden sunset exit artwork.
