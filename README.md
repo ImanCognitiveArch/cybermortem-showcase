@@ -1,4 +1,4 @@
-# CYBERMORTEM
+# CYBERMORTEM — Version 16.1.0
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
@@ -7,6 +7,21 @@
 Each run carries a full inner year through autumn rain, crystalline winter, spring bloom, and summer light. One minute brings the city through day, dusk, night, and dawn. As survivors move deeper into Neo-Eden, ruined doorways become enemy entrances, quiet estates reveal calm flowers, and the final half-minute becomes a deliberate clear-the-field finale.
 
 ![Four seasons in Neo-Eden](assets/showcase/seasons-v16.webp)
+
+
+## Version 16.1.0 · New signal, sharper silhouettes
+
+One unified startup loader, a single entry signature, tactile selection tones, and refreshed 8 FPS survivor-card motion lead into a brighter Neo-Eden. The newest encounter art distinguishes damage by health state and gives a neon-armored runner three speed-matched gaits. The loss screen now carries a quiet, localized reflection about learning from a setback.
+
+<div align="center">
+  <img src="assets/showcase/01-menu.webp" alt="CYBERMORTEM character selection" width="48%">
+  <img src="assets/showcase/02-combat.webp" alt="Combat across Neo-Eden" width="48%">
+  <img src="assets/showcase/tron-robot-v1610.webp" alt="Three-gait neon armored enemy" width="48%">
+  <img src="assets/showcase/enemy-damage-v1610.webp" alt="Enemy health and damage-state art" width="48%">
+  <img src="assets/showcase/hero-sequence-v1610.webp" alt="Survivor animation frames" width="80%">
+</div>
+
+[Read the Version 16.1.0 release notes](RELEASE_1610.md)
 
 ## World details
 

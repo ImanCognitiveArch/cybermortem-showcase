@@ -17,3 +17,7 @@ The initial review request was submitted through developers.poki.com with a dire
 ## Launch campaign Â· PUBLISHED
 
 The official introduction was published on X with a 30-second gameplay video, presenting the game through clinical psychology and active meditation architecture.
+
+## Version 16.1.0
+
+Promotional gallery updated with the latest survivor sequence, damage-state atlas, and neon robot gait sheet. No game source is included in this showcase.
