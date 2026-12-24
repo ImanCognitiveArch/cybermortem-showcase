@@ -69,12 +69,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v16.1.0**
+**v16.2.0**
 
-- Consolidated startup into a single progress loader and limited the Audio Signature to the initial entry.
-- Added tactile Web Audio feedback for character and district selection and launch confirmation.
-- Refined character animation playback and enemy presentation across desktop and mobile.
-- Improved contrast and presentation for the city, enemy roster, and defeat screen.
+Version 16.2.0 adds 30 randomized defeat reflections in every supported language, fixes menu audio routing, starts the selected character theme after audio activation, restores tactile menu feedback, and preloads the Neo-Eden sunset exit artwork.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
