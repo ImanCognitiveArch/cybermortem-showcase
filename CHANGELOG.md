@@ -1,5 +1,9 @@
 # Changelog
 
+## v16.4.1
+
+Restores a centered cover splash with a single progress bar, updates the cover to quality-77 WebP, and fixes the five-second enemy wave chain while preserving procedural rooms.
+
 ## v16.3.0
 
 Hard mode now strengthens enemies without multiplying population; simultaneous enemies are capped at 90 on mobile and 130 on desktop. Normal mode opens with a six-enemy wave. The duplicate intro loading bar is removed, and guardian sprite sheets drive boss rendering and sword strikes. Thirty localized defeat reflections remain active.
