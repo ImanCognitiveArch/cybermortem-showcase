@@ -1,5 +1,20 @@
 # Changelog
 
+## Version 17.2.0
+
+### Work completed in this version
+- Fixed the syntax error that stopped the gameplay draw loop after entering a district.
+- Added four 10-row hero atlases with lossless WebP, 150×150 cells, 2 px gutters, and row manifests.
+- Kept manifest data in JavaScript for local-file and HTTP runtime compatibility.
+- Built and verified the Itch package only.
+
+### Current game status
+- Extracted package entered a district in file and HTTP runs; canvas, city, enemies, and player movement rendered with no browser runtime errors or failed asset requests.
+- Poki build and release/poki push are paused.
+
+### Next step
+- Review the added hero action rows before resuming Poki work.
+
 ## Version 17.1.0
 
 - Added a strict 2 px transparent gutter protocol, exact crop math, nearest-neighbor drawing, and rounded positions.
