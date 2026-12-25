@@ -1,4 +1,18 @@
-## Version 17.0.0\n\n- Seasonal 30 × 8 city atlas and 8-frame UFO sheet.\n- Lossless Easter egg animation and permanent sprite sheet contract.\n- Hero action-sheet authoring and full enemy runtime migration remain follow-up work.\n\n# Changelog
+# Changelog
+
+## Version 17.1.0
+
+- Added a strict 2 px transparent gutter protocol, exact crop math, nearest-neighbor drawing, and rounded positions.
+- Repacked the city and enemy atlases; stage-based enemy rendering now uses all stage rows.
+- Rebuilt the 50 pickup cells with distinct transparent icons and connected walk/run movement.
+- Chromium and both ZIP integrity checks passed.
+- The four hero sources still contain six rows; the full ten-action hero artwork remains unfinished.
+
+## Version 17.0.0
+
+- Seasonal 30 × 8 city atlas and 8-frame UFO sheet.
+- Lossless Easter egg animation and permanent sprite sheet contract.
+- Hero action-sheet authoring and full enemy runtime migration remained follow-up work.
 
 ## v16.6.0
 
@@ -7,6 +21,7 @@
 - Added 30 city objects with eight seasonal and powered states each, connected to the game clock.
 - Preserved procedural room generation and exclusions.
 - Regenerated and checked the Itch and Poki archives.
+
 ## v16.5.1
 
 The v16.5.0 package included the new city atlas, but a later seasonal-renderer override still drew the older landmark sheets. This hotfix routes the final draw pass to the new isometric atlas so parks, charging platforms, flying taxis, substations, waterworks, apartments, and estates appear in gameplay.
