@@ -69,9 +69,14 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v16.4.1**
+**v16.5.0**
 
-Restores a centered cover splash with a single progress bar, updates the cover to quality-77 WebP, and fixes the five-second enemy wave chain while preserving procedural rooms.
+- Repacked four authored hero animation sheets to 150×150 transparent lossless WebP cells with fixed rows and 1px gutters.
+- Repacked enemy locomotion, damage-state, and shared gait sheets to 100×100 transparent lossless WebP cells.
+- Added an authored isometric landmark atlas and a sword-wielding cyberpunk guardian animation.
+- Procedural rooms and their open-space/path exclusion remain active; vehicle props render at half scale.
+- Removed renderer-added enemy bloom and tiny isolated ground specks.
+- Added global first-gesture Web Audio unlock for Titan-X menu music and removed the repeated menu Audio Signature.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
