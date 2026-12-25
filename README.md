@@ -1,15 +1,15 @@
-# CYBERMORTEM — Version 16.5.0
+# CYBERMORTEM â€” Version 16.5.0
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
-**Version 16.0.0 · Five districts · A 15-minute year**
+**Version 16.0.0 Â· Five districts Â· A 15-minute year**
 
 Each run carries a full inner year through autumn rain, crystalline winter, spring bloom, and summer light. One minute brings the city through day, dusk, night, and dawn. As survivors move deeper into Neo-Eden, ruined doorways become enemy entrances, quiet estates reveal calm flowers, and the final half-minute becomes a deliberate clear-the-field finale.
 
 ![Four seasons in Neo-Eden](assets/showcase/seasons-v16.webp)
 
 
-## Version 16.5.0 · New city and guardian artwork
+## Version 16.5.0 Â· New city and guardian artwork
 
 The new release uses standardized transparent lossless sprite grids, adds detailed isometric city landmarks and a sword-wielding cyberpunk guardian, and keeps the procedural rooms in the world.
 
@@ -38,12 +38,12 @@ This showcase repository contains promotional media and release information, not
 
 ---
 
-![CYBERMORTEM — Neon Vanguard in the Rain](assets/cover_final_logo.png)
+![CYBERMORTEM â€” Neon Vanguard in the Rain](assets/cover_final_logo.png)
 
 **Cognitive Sanctuary & Active Meditation Architecture**
 
 <!-- gallery-1550:start -->
-## Neo-Eden · Version 15.5.0
+## Neo-Eden Â· Version 15.5.0
 
 ![Neo-Eden city districts](assets/showcase/city-preview-1550.webp)
 
@@ -63,15 +63,19 @@ City and guardian artwork previews. The studio image illustrates the available c
 
 A browser survival roguelite set in five neon districts. Choose a survivor, navigate changing rooms, and explore a fictional journey inspired by psychological ideas about attention, connection and growth. The game makes no clinical efficacy claims.
 
-[Play on Itch.io](https://imancognitivearch.itch.io/cybermortem) · [Creator](https://github.com/ImanCognitiveArch/)
+[Play on Itch.io](https://imancognitivearch.itch.io/cybermortem) Â· [Creator](https://github.com/ImanCognitiveArch/)
 
 <!-- release:start -->
 ## Latest Release & Version Log
 
+**v16.5.1**
+
+- Fixed the final seasonal renderer to display the detailed city atlas and replaced dense floor marks with sparse reflections; procedural rooms remain intact.
+
 **v16.5.0**
 
-- Repacked four authored hero animation sheets to 150×150 transparent lossless WebP cells with fixed rows and 1px gutters.
-- Repacked enemy locomotion, damage-state, and shared gait sheets to 100×100 transparent lossless WebP cells.
+- Repacked four authored hero animation sheets to 150Ã—150 transparent lossless WebP cells with fixed rows and 1px gutters.
+- Repacked enemy locomotion, damage-state, and shared gait sheets to 100Ã—100 transparent lossless WebP cells.
 - Added an authored isometric landmark atlas and a sword-wielding cyberpunk guardian animation.
 - Procedural rooms and their open-space/path exclusion remain active; vehicle props render at half scale.
 - Removed renderer-added enemy bloom and tiny isolated ground specks.
