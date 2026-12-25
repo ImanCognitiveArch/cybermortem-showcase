@@ -1,4 +1,4 @@
-# CYBERMORTEM â€” Version 16.5.0
+# CYBERMORTEM — Version 16.6.0
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
@@ -71,19 +71,19 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 **v16.6.0**
 
 ## Work completed in this version
-- Rebuilt the guardian atlas with a distinct faceted ward/parry row; preserved the original sword-action row and exported lossless transparent WebP.
-- Repacked enemy-rim and enemy-walk sheets into strict 100 × 100 px cells with 1 px transparent gutters. Kept the already compliant enemy-standard atlas after its grid, gutter, VP8L and row-uniqueness checks passed.
-- Replaced the active city atlas with 30 distinct isometric landmarks, each in one 8-cell row ordered OFF Spring/Summer/Fall/Winter then ON Spring/Summer/Fall/Winter. Added deterministic runtime selection from the game's season and day/night cycle, with subtle powered-state glow.
-- Kept the existing room layout and room path/spawn exclusions in place; city artwork changes only affect exterior landmarks.
-- Added the persistent sprite-sheet standard, reusable Pillow builder/validator and a 30-object state manifest to the Research-Portfolio.
+- Added a permanent sprite-sheet standard and a reusable build/validation toolkit.
+- Rebuilt the guardian atlas with a distinct defense/parry row and 240 × 240 px cells; rebuilt enemy-rim and enemy-walk with 100 × 100 px cells.
+- Added 30 isometric city objects with eight seasonal/power states per object and connected them to the game calendar and day/night cycle.
+- Preserved procedural rooms and their path/spawn exclusions.
+- Regenerated and checked both v16.6.0 distribution archives.
 
 ## Current game status
-- Source version: 16.6.0. Itch and Poki archives are generated from the same working tree and receive archive-integrity and asset-grid checks before delivery.
-- The active hero atlases already use 150 × 150 px cells with 1 px gutters. Older hero atlas URLs were removed from the active menu animation source.
-- The private GitHub checkout and requested release/poki branch still require a repository sync; the showcase repository is a separate public checkout. No remote branch or tag is recorded as complete until its push is confirmed.
+- Private `main` and `release/poki` contain the v16.6.0 source and regenerated Poki build.
+- The Itch and Poki archives report version 16.6.0 and pass archive integrity checks.
+- Visual review of desktop gameplay and the hosted Poki build remains the next review task.
 
 ## Next planned step
-- Review the desktop and Poki builds in-browser for city scale, season/power transitions, guardian defense animation and mobile performance. Then sync the same verified files to private main, release/poki and cybermortem-showcase, and create tag v16.6.0 on each requested repository.
+- Review city scale, seasonal/powered transitions, guardian defense timing and mobile behavior in browser, then make the next gameplay polish pass.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
