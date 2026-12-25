@@ -1,4 +1,4 @@
-# Distribution log
+## Version 17.0.0\n\nItch and Poki packages were built from the private game source. The showcase tracks the public release notes and version.\n\n# Distribution log
 
 ## v10.0.0 - prepared
 

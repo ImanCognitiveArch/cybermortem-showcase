@@ -1,4 +1,4 @@
-# Changelog
+## Version 17.0.0\n\n- Seasonal 30 × 8 city atlas and 8-frame UFO sheet.\n- Lossless Easter egg animation and permanent sprite sheet contract.\n- Hero action-sheet authoring and full enemy runtime migration remain follow-up work.\n\n# Changelog
 
 ## v16.6.0
 
