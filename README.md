@@ -1,4 +1,4 @@
-# CYBERMORTEM — Version 16.1.0
+# CYBERMORTEM — Version 16.5.0
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
@@ -9,19 +9,18 @@ Each run carries a full inner year through autumn rain, crystalline winter, spri
 ![Four seasons in Neo-Eden](assets/showcase/seasons-v16.webp)
 
 
-## Version 16.1.0 · New signal, sharper silhouettes
+## Version 16.5.0 · New city and guardian artwork
 
-One unified startup loader, a single entry signature, tactile selection tones, and refreshed 8 FPS survivor-card motion lead into a brighter Neo-Eden. The newest encounter art distinguishes damage by health state and gives a neon-armored runner three speed-matched gaits. The loss screen now carries a quiet, localized reflection about learning from a setback.
+The new release uses standardized transparent lossless sprite grids, adds detailed isometric city landmarks and a sword-wielding cyberpunk guardian, and keeps the procedural rooms in the world.
 
 <div align="center">
+  <img src="screenshots/city-landmarks-v16.5.0.webp" alt="Isometric neon city landmark sprite atlas" width="90%">
+  <img src="screenshots/sword-guardian-v16.5.0.webp" alt="Cyberpunk sword guardian animation sheet" width="90%">
   <img src="assets/showcase/01-menu.webp" alt="CYBERMORTEM character selection" width="48%">
   <img src="assets/showcase/02-combat.webp" alt="Combat across Neo-Eden" width="48%">
-  <img src="assets/showcase/tron-robot-v1610.webp" alt="Three-gait neon armored enemy" width="48%">
-  <img src="assets/showcase/enemy-damage-v1610.webp" alt="Enemy health and damage-state art" width="48%">
-  <img src="assets/showcase/hero-sequence-v1610.webp" alt="Survivor animation frames" width="80%">
 </div>
 
-[Read the Version 16.1.0 release notes](RELEASE_1610.md)
+[Read the Version 16.5.0 release notes](RELEASE_1650.md)
 
 ## World details
 
@@ -69,9 +68,9 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v16.4.1**
+**v16.5.0**
 
-Restores a centered cover splash with a single progress bar, updates the cover to quality-77 WebP, and fixes the five-second enemy wave chain while preserving procedural rooms.
+Standardized transparent sprite grids, new isometric city and sword guardian artwork, preserved procedural rooms, cleaner ground and enemy rendering, and a first-interaction Titan-X music unlock.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

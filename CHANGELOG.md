@@ -1,3 +1,7 @@
+## 16.5.0
+- Published new isometric city landmark and sword-guardian artwork to the promotional gallery.
+- Updated the showcase release version to 16.5.0.
+
 # Changelog
 
 ## v16.4.1
