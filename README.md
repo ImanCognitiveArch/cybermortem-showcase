@@ -70,16 +70,11 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 
 **v16.5.1**
 
-- Fixed the final seasonal renderer to display the detailed city atlas and replaced dense floor marks with sparse reflections; procedural rooms remain intact.
+The v16.5.0 package included the new city atlas, but a later seasonal-renderer override still drew the older landmark sheets. This hotfix routes the final draw pass to the new isometric atlas so parks, charging platforms, flying taxis, substations, waterworks, apartments, and estates appear in gameplay.
 
-**v16.5.0**
+The background was also still using the old dense procedural markings. v16.5.1 replaces them with a cleaner wet-asphalt ground pattern and sparse, longer neon reflections. Procedural rooms and path exclusions remain unchanged.
 
-- Repacked four authored hero animation sheets to 150Ã—150 transparent lossless WebP cells with fixed rows and 1px gutters.
-- Repacked enemy locomotion, damage-state, and shared gait sheets to 100Ã—100 transparent lossless WebP cells.
-- Added an authored isometric landmark atlas and a sword-wielding cyberpunk guardian animation.
-- Procedural rooms and their open-space/path exclusion remain active; vehicle props render at half scale.
-- Removed renderer-added enemy bloom and tiny isolated ground specks.
-- Added global first-gesture Web Audio unlock for Titan-X menu music and removed the repeated menu Audio Signature.
+Packages: CyberMortem-v16.5.1-itch.zip and CyberMortem-Poki-v16.5.1.zip.
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.
