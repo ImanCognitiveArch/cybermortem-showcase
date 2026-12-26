@@ -64,3 +64,10 @@ Packages: CyberMortem-v16.5.1-itch.zip and CyberMortem-Poki-v16.5.1.zip.
 
 - Published new isometric city landmark and sword-guardian artwork to the promotional gallery.
 - Updated the showcase release version to 16.5.0.
+
+## Version 17.5.0
+
+- Rebuilt the city atlas using safe-box auto-fit, 4 px inner padding, 2 px transparent gutters and bottom-center anchors.
+- Fixed enemy facing, pause-time animation freeze and standard projectile consumption after the first hit.
+- Verified Chrome gameplay on local file and HTTP with no console, page or HTTP errors.
+- Poki remains paused.

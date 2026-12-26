@@ -25,3 +25,7 @@ The official introduction was published on X with a 30-second gameplay video, pr
 ## Version 16.1.0
 
 Promotional gallery updated with the latest survivor sequence, damage-state atlas, and neon robot gait sheet. No game source is included in this showcase.
+
+## Version 17.5.0
+
+The Itch archive was built from private main and passed ZIP CRC and required-file checks. Browser QA passed in Chrome over file:// and local HTTP. The Poki package and release/poki push remain paused.

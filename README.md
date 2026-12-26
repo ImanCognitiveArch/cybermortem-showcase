@@ -1,4 +1,4 @@
-# CYBERMORTEM — Version 17.4.0
+# CYBERMORTEM — Version 17.5.0
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
@@ -66,6 +66,14 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 [Play on Itch.io](https://imancognitivearch.itch.io/cybermortem) Â· [Creator](https://github.com/ImanCognitiveArch/)
 
 <!-- release:start -->
+## Version 17.5.0
+
+Safe-box city atlas fitting, player-facing enemies, frozen Pause animations and single-target ordinary shots. Chrome checks passed over file:// and local HTTP without console, page or HTTP errors.
+
+[Read the Version 17.5.0 release notes](RELEASE_NOTES_v17.5.0.md)
+
+![Version 17.5.0 gameplay in Chrome](screenshots/gameplay-v17.5.0-http.png)
+
 ## Latest Release & Version Log
 
 **v17.4.0**
