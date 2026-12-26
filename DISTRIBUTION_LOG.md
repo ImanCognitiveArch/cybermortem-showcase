@@ -34,3 +34,9 @@ The Itch archive was built from private main and passed ZIP CRC and required-fil
 ## Version 18.1.0
 
 Private main and public showcase updated to v18.1.0. The Itch archive CyberMortem-v18.1.0-itch.zip was built and CRC-checked from the private game source. Poki package and release/poki remain paused.
+
+## v18.2.0
+- Itch package: CyberMortem-v18.2.0-itch.zip (CRC verified).
+- Published source: private main; public showcase main.
+- Browser validation: local service and atlas HTTP 200 on project PC; cloud Chrome loopback unavailable. No console-clean claim.
+- Poki: paused.

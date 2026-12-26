@@ -137,3 +137,10 @@ Packages: CyberMortem-v16.5.1-itch.zip and CyberMortem-Poki-v16.5.1.zip.
 
 ### Next step
 - Review the Itch package in Windows Chrome and gather player feedback.
+
+## Version 18.2.0
+- Cleaned faint low-alpha gray matte pixels across all 240 city atlas cells.
+- Removed the boutique base specks and narrow residential tower edge fragment.
+- Preserved lossless RGBA WebP, 2px atlas gutters and the city object layout.
+- Local HTTP checks returned 200 for the game metadata and city atlas. Cloud Chrome could not access the Windows device loopback, so browser-console/visual verification is outstanding.
+- Poki release remains paused.
