@@ -14,4 +14,4 @@ A stability and asset pass focused on clean startup, a smaller playable build, a
 ## Verification
 - Chrome over http://127.0.0.1:8080: four fresh runs initialized; no console exceptions; canvas rendered; no WAV requests.
 - Target city cells passed safe-box and transparent-gutter checks.
-- Itch package integrity passed: 104 files, 48,787,837 bytes, no WAVs.
+- Itch package integrity passed: 112 files, no WAVs; runtime-loaded files are included.
