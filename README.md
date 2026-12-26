@@ -1,4 +1,4 @@
-# CYBERMORTEM — Version 16.6.0
+# CYBERMORTEM — Version 17.4.0
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
@@ -68,22 +68,32 @@ A browser survival roguelite set in five neon districts. Choose a survivor, navi
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v16.6.0**
+**v17.4.0**
 
 ## Work completed in this version
-- Added a permanent sprite-sheet standard and a reusable build/validation toolkit.
-- Rebuilt the guardian atlas with a distinct defense/parry row and 240 × 240 px cells; rebuilt enemy-rim and enemy-walk with 100 × 100 px cells.
-- Added 30 isometric city objects with eight seasonal/power states per object and connected them to the game calendar and day/night cycle.
-- Preserved procedural rooms and their path/spawn exclusions.
-- Regenerated and checked both v16.6.0 distribution archives.
+- Five stage atlases now contain 50 original models and Walk/Run/Attack animation rows, with eight frames at 8 FPS and 2 px transparent gutters.
+- Google Chrome gameplay passed on all five stages from both `file://` and local HTTP with zero console errors, uncaught page errors, or failed HTTP responses.
+- Stage 5's Celestial Colossus and Primordial Angel were verified at their 128 px and 192 px cell sizes.
+- The Itch archive passed its ZIP integrity and required-file checks.
 
 ## Current game status
-- Private `main` and `release/poki` contain the v16.6.0 source and regenerated Poki build.
-- The Itch and Poki archives report version 16.6.0 and pass archive integrity checks.
-- Visual review of desktop gameplay and the hosted Poki build remains the next review task.
+- Version 17.4.0 is ready for Itch distribution.
+- Poki packaging and `release/poki` remain paused.
 
 ## Next planned step
-- Review city scale, seasonal/powered transitions, guardian defense timing and mobile behavior in browser, then make the next gameplay polish pass.
+- Review these stage captures and complete longer device play sessions before resuming Poki work.
+
+<div align="center">
+  <img src="screenshots/enemy-stage1-v17.4.0.png" alt="Stage 1 enemy gameplay" width="32%">
+  <img src="screenshots/enemy-stage2-v17.4.0.png" alt="Stage 2 enemy gameplay" width="32%">
+  <img src="screenshots/enemy-stage3-v17.4.0.png" alt="Stage 3 enemy gameplay" width="32%">
+  <img src="screenshots/enemy-stage4-v17.4.0.png" alt="Stage 4 enemy gameplay" width="32%">
+  <img src="screenshots/enemy-stage5-v17.4.0.png" alt="Stage 5 enemy gameplay" width="32%">
+  <img src="screenshots/enemy-stage5-roles-9-10-v17.4.0.png" alt="Stage 5 Celestial Colossus and Primordial Angel" width="32%">
+</div>
+
+[Read the Version 17.4.0 release notes](RELEASE_NOTES_v17.4.0.md)
+
 <!-- release:end -->
 
 See [CHANGELOG.md](CHANGELOG.md) for release history.

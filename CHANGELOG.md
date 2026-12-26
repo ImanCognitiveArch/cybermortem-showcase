@@ -1,5 +1,20 @@
 # Changelog
 
+## Version 17.4.0
+
+### Work completed in this version
+- Finalized five stage-specific atlases with 50 original models, 30 animation rows per stage, eight frames at 8 FPS, and transparent 2 px gutters.
+- Updated runtime routing and Service Worker cache for all five atlases and manifests.
+- Passed 10 Chrome gameplay entries across stages 1–5 on `file://` and local HTTP with zero console, page, or HTTP errors.
+- Built and CRC-verified the Itch archive.
+
+### Current game status
+- Version 17.4.0 is ready for Itch distribution.
+- Poki packaging and `release/poki` remain paused.
+
+### Next planned step
+- Review the screenshots and complete longer device play sessions before resuming Poki work.
+
 ## Version 17.2.0
 
 ### Work completed in this version
