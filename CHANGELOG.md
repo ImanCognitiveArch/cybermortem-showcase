@@ -1,3 +1,35 @@
+## Version 18.0.0
+
+### Work completed in this version
+- Validated all five enemy atlases against the 2px gutter and 4px safe-box protocol; manifests record passing validation and bottom-center anchoring.
+- Enabled animated hero sheets in desktop performance mode, including gameplay-timed Walk and Shift-sprint rows.
+- Localized HELP, all internal guidance, all four hero names, and original names for all 50 enemies across ten supported languages.
+- Added the CYBERMORTEM lore lexicon and four distinct layered procedural hero themes with a four-second crossfade to adaptive stage music.
+- Fixed the optional guardian attack callback that could raise a runtime ReferenceError.
+- Updated the service-worker cache and game version to 18.0.0.
+
+### Current game status
+- Chrome desktop/mobile-emulation checks passed on file:// and HTTP with no console, page, or HTTP errors. Enemy and hero atlases loaded; HELP localization passed in all ten supported languages.
+- Desktop keyboard movement and Shift sprint were separately exercised. Desktop Audio Signature and hero-theme transition paths passed.
+- Poki package and release/poki remain paused.
+
+### Next step
+- Review the Golden Master package on itch.io and gather player feedback.
+
+## Version 17.7.0
+
+### Work completed in this version
+- Restored and Safe-Box checked all 240 city cells from the complete source; no building pixels were cropped or erased.
+- Removed ground confetti pixels and decorative seasonal flecks.
+- Added Shift and touch sprint with 5-second capacity, 10-second cooldown, and 10-second linear recharge, including partial use.
+- Updated HELP and NEURAL ARCHIVES, softened and unlocked the Audio Signature on first interaction, and updated the service-worker cache.
+
+### Current game status
+- Chrome checks passed on file://, HTTP, and iPhone emulation with no console errors.
+- Itch archive verification is in progress. Poki remains paused.
+
+### Next step
+- Review release screenshots and continue the next approved art and gameplay pass.
 # Changelog
 
 ## Version 17.6.0
@@ -7,7 +39,7 @@
 - Removed disconnected roof fragments from all 240 seasonal city cells; transparent two-pixel gutters verified.
 - Kept menu rain moving independently of gameplay pause and removed the full-page exit backdrop.
 - Added first-interaction audio resume, visible Sound On/Off state, and the intro signature cue.
-- Added Story, Controls & Mechanics, and five-district Enemy Codex views with 50 real enemy thumbnails.
+- Added Story, Controls & Mechanics, and five-district Neural Archives views with 50 real enemy thumbnails.
 - Enlarged locked-stage icons and randomized enemy animation phase on spawn.
 
 ### Current game status
@@ -22,7 +54,7 @@
 ### Work completed in this version
 - Finalized five stage-specific atlases with 50 original models, 30 animation rows per stage, eight frames at 8 FPS, and transparent 2 px gutters.
 - Updated runtime routing and Service Worker cache for all five atlases and manifests.
-- Passed 10 Chrome gameplay entries across stages 1–5 on `file://` and local HTTP with zero console, page, or HTTP errors.
+- Passed 10 Chrome gameplay entries across stages 1â€“5 on `file://` and local HTTP with zero console, page, or HTTP errors.
 - Built and CRC-verified the Itch archive.
 
 ### Current game status
@@ -36,7 +68,7 @@
 
 ### Work completed in this version
 - Fixed the syntax error that stopped the gameplay draw loop after entering a district.
-- Added four 10-row hero atlases with lossless WebP, 150×150 cells, 2 px gutters, and row manifests.
+- Added four 10-row hero atlases with lossless WebP, 150Ã—150 cells, 2 px gutters, and row manifests.
 - Kept manifest data in JavaScript for local-file and HTTP runtime compatibility.
 - Built and verified the Itch package only.
 
@@ -57,14 +89,14 @@
 
 ## Version 17.0.0
 
-- Seasonal 30 × 8 city atlas and 8-frame UFO sheet.
+- Seasonal 30 Ã— 8 city atlas and 8-frame UFO sheet.
 - Lossless Easter egg animation and permanent sprite sheet contract.
 - Hero action-sheet authoring and full enemy runtime migration remained follow-up work.
 
 ## v16.6.0
 
 - Adopted the permanent sprite-sheet standard and reusable build/validation toolkit.
-- Rebuilt guardian cells to 240 × 240 px and enemy-rim/enemy-walk to 100 × 100 px, all with transparent 1 px gutters and lossless WebP.
+- Rebuilt guardian cells to 240 Ã— 240 px and enemy-rim/enemy-walk to 100 Ã— 100 px, all with transparent 1 px gutters and lossless WebP.
 - Added 30 city objects with eight seasonal and powered states each, connected to the game clock.
 - Preserved procedural room generation and exclusions.
 - Regenerated and checked the Itch and Poki archives.
