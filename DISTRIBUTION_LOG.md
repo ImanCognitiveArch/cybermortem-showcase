@@ -29,3 +29,8 @@ Promotional gallery updated with the latest survivor sequence, damage-state atla
 ## Version 17.5.0
 
 The Itch archive was built from private main and passed ZIP CRC and required-file checks. Browser QA passed in Chrome over file:// and local HTTP. The Poki package and release/poki push remain paused.
+
+
+## Version 18.1.0
+
+Private main and public showcase updated to v18.1.0. The Itch archive CyberMortem-v18.1.0-itch.zip was built and CRC-checked from the private game source. Poki package and release/poki remain paused.

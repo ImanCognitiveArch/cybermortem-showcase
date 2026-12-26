@@ -120,3 +120,20 @@ Packages: CyberMortem-v16.5.1-itch.zip and CyberMortem-Poki-v16.5.1.zip.
 - Fixed enemy facing, pause-time animation freeze and standard projectile consumption after the first hit.
 - Verified Chrome gameplay on local file and HTTP with no console, page or HTTP errors.
 - Poki remains paused.
+
+
+## Version 18.1.0
+
+### Work completed
+- Rebuilt the city atlas from fresh source art: 30 objects, eight distinct states, 2px transparent gutters and a 4px safe box.
+- Restored desktop Walk/Run row selection, reduced egg and flower drop rates by half, and audited all 50 egg effect mappings.
+- Added five rendered multilayer PCM themes and four-second crossfades on hero selection.
+- Updated non-gameplay rain, HELP icon positioning, selection highlights, lock art and sprint HUD placement.
+- Bumped the game and service-worker cache to 18.1.0; added audio/UI precache.
+
+### Current status
+- City atlas passed scripted transparency, safe-box, distinct-state and lossless WebP checks. Itch archive CRC passed.
+- Browser cloud policy blocked file:// navigation; no browser workaround was used. Poki remains paused.
+
+### Next step
+- Review the Itch package in Windows Chrome and gather player feedback.
