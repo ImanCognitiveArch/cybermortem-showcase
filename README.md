@@ -1,7 +1,7 @@
-# CYBERMORTEM — Version 19.2.0
-**19.2.0 release:** Fixed a delayed gameplay crash, bounded combat load, and added reproducible daily runs plus three weapon evolutions.
+# CYBERMORTEM — Version 19.3.0
+**19.3.0 release:** Fixed the delayed gameplay crash and lowered dense-scene frame cost with a screen-sized Canvas budget, daily runs, and three weapon evolutions.
 
-[Read the Version 19.2.0 release notes](RELEASE_NOTES_v19.2.0.md)
+[Read the Version 19.3.0 release notes](RELEASE_NOTES_v19.3.0.md)
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
