@@ -1,7 +1,7 @@
-# CYBERMORTEM — Version 19.1.0
-**19.1.0 release:** Stable hero switching, refreshed city-atlas cells, live procedural hero themes, leaner packaging, and MORTEM senses tied to the in-game calendar.
+# CYBERMORTEM — Version 19.2.0
+**19.2.0 release:** Fixed a delayed gameplay crash, bounded combat load, and added reproducible daily runs plus three weapon evolutions.
 
-[Read the Version 19.1.0 release notes](RELEASE_NOTES_v19.1.0.md)
+[Read the Version 19.2.0 release notes](RELEASE_NOTES_v19.2.0.md)
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
