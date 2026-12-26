@@ -1,4 +1,7 @@
-# CYBERMORTEM — Version 17.5.0
+# CYBERMORTEM — Version 19.1.0
+**19.1.0 release:** Stable hero switching, refreshed city-atlas cells, live procedural hero themes, leaner packaging, and MORTEM senses tied to the in-game calendar.
+
+[Read the Version 19.1.0 release notes](RELEASE_NOTES_v19.1.0.md)
 
 ### A neon survival story of memory, resilience, and the changing year inside Neo-Eden.
 
