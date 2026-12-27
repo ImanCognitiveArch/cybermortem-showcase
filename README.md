@@ -1,8 +1,8 @@
-# CYBERMORTEM · Version 19.5.0
+# CYBERMORTEM · Version 19.6.0
 
 **A neon survival story of memory, resilience, and a changing year inside Neo-Eden.**
 
-[Play on itch.io](https://imancognitivearch.itch.io/cybermortem) · [Release notes](RELEASE_NOTES_v19.5.0.md)
+[Play on itch.io](https://imancognitivearch.itch.io/cybermortem) · [Release notes](RELEASE_NOTES_v19.6.0.md)
 
 ## One run. One year. Fifteen minutes.
 
@@ -33,10 +33,10 @@ Groups use role-weighted steering: predicted pursuit, local separation, and obst
 ## Current game captures
 
 <div align="center">
-  <img src="screenshots/v19.5.0-menu.png" alt="Character and district selection in the current version" width="49%">
+  <img src="screenshots/v19.6.0-menu.png" alt="Character and district selection in the current version" width="49%">
   <img src="screenshots/v19.5.0-daily.png" alt="Daily Challenge during a run" width="49%">
-  <img src="screenshots/v19.5.0-help.png" alt="Hero stories and district scenes in HELP" width="49%">
-  <img src="screenshots/v19.5.0-trophies.png" alt="Trophy artwork and score thresholds" width="49%">
+  <img src="screenshots/v19.6.0-help.png" alt="Hero stories and district scenes in HELP" width="49%">
+  <img src="screenshots/v19.6.0-trophies.png" alt="Trophy artwork and score thresholds" width="49%">
   <img src="screenshots/v19.5.0-mobile-exit.png" alt="Mobile story ending with the full hero group visible" width="49%">
 </div>
 
@@ -47,25 +47,21 @@ Our first targets are **65% visitor-to-gameplay conversion** and **five minutes 
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v19.5.0**
+**v19.6.0**
 
-CYBERMORTEM v19.5.0 — Clearer Choices, Smarter Crowds
+CYBERMORTEM v19.6.0 — First-Run Clarity & Combat Flow
 
-A focused polish release for Neo-Eden: clearer menus, a shared daily run, readable trophies, and lighter combat.
+A focused release for smoother opening combat, clearer navigation, and reliable daily rematches.
 
-- Daily Challenge uses the current local date as a shared deterministic seed. Entering it shows a dedicated in-run banner; HELP explains the 15-minute year and same-seed rematches.
-- Enemy population is capped 20% lower on desktop and touch. Role-weighted pursuit and formation behavior keep pressure up while reducing crowd-update work.
-- Standard shots consume on the first enemy hit. Piercing remains tied to the explicit Bore evolution.
-- District cards now keep their artwork clear, align captions consistently, and place bright lock icons over the artwork instead of over labels.
-- Removed the redundant Sound on overlay; the music control remains in Options. Restored visible plus/minus zoom symbols.
-- Gave the affirmation its own cyan frame and kept Rival Intel in a separate dark red lane.
-- The season calendar now appears only for brief day/night and season changes during gameplay.
-- HELP now includes district scenes, four hero stories, and a Daily Challenge visual guide. Score & Trophies cards now show clear trophy artwork.
-- Reframed the mobile exit artwork to show the full group and made its copy panel more transparent. Exit controls and behavior are unchanged.
-- Updated the showcase with current screenshots and a high-level enemy movement explanation.
-- Fixed the public-notes GitHub Action so unapproved/lightweight tags skip cleanly; approved notes are checked before they reach the showcase.
+- Skip appears with the title cover rather than during game loading. Exit stays on one line; Enter District, Continue, and zoom controls have consistent, legible styling.
+- Removed repeated city-object work from the enemy update loop, capped active hostile hazards, and tuned Stage 1 shots with a readable ballistic arc and slower cadence.
+- Daily Challenge shows the date as YYYY/MM/DD. Result cards can replay the same seed and rules or copy the seed separately.
+- Upgrade choices use a compact mobile layout. Trophy art now uses the trophy sprite sheet and fits without an internal vertical scrollbar.
+- Bounded seasonal weather follows the in-game calendar. A share action uses the device share sheet where available and clipboard fallback elsewhere.
+- Removed the redundant Sound on overlay; audio remains configurable in Options.
+- Replaced the menu, Daily Challenge, HELP, and trophy gallery captures with fresh v19.6.0 Chrome screenshots.
 
-Enemy groups use role-weighted steering with predicted pursuit, nearby-body separation, and obstacle-aware positioning. This is a custom formation model rather than textbook Boids; no game source is included in the showcase.
+Enemy groups continue to use role-weighted steering with predicted pursuit, nearby-body separation, and obstacle-aware positioning. This is a custom formation model rather than textbook Boids; no game source is included in the showcase.
 <!-- release:end -->
 
 Share today’s seed, invite a friend, and tell us what made Neo-Eden feel worth saving.

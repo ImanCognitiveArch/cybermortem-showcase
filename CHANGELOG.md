@@ -164,3 +164,15 @@ Packages: CyberMortem-v16.5.1-itch.zip and CyberMortem-Poki-v16.5.1.zip.
 - Local HTTP checks returned 200 for the game metadata and city atlas. Cloud Chrome could not access the Windows device loopback, so browser-console/visual verification is outstanding.
 - Poki release remains paused.
 
+
+
+## Version 19.6.0
+
+- Moved Skip to the title cover so it is absent during game loading.
+- Removed repeated city-object work from enemy updates, bounded hostile projectiles, and tuned Stage 1 ballistic shots.
+- Added a readable YYYY/MM/DD daily challenge date and a functional same-seed rematch action with separate seed copying.
+- Kept Exit on one line, corrected cyan navigation/continue styling, and fixed zoom control glyphs.
+- Reworked upgrade cards for compact mobile readability and displayed earned/locked trophy sprite art without internal scroll.
+- Connected bounded seasonal weather particles to the in-game season.
+- Added a share action and removed the redundant Sound on overlay while retaining audio controls in Options.
+- Chrome HTTP smoke checks covered desktop and mobile layouts, same-seed replay, trophies, upgrades, and clean browser errors.
