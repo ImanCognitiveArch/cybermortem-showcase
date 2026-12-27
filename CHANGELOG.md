@@ -1,4 +1,4 @@
-## Version 18.0.0
+﻿## Version 18.0.0
 
 ### Work completed in this version
 - Validated all five enemy atlases against the 2px gutter and 4px safe-box protocol; manifests record passing validation and bottom-center anchoring.
@@ -32,6 +32,10 @@
 - Review release screenshots and continue the next approved art and gameplay pass.
 # Changelog
 
+## Version 19.5.0
+
+Clearer menus, a same-seed Daily Challenge, trophy artwork, readable district cards, brief calendar cues, and 20% fewer active enemies. The public-notes Action now skips unapproved tags cleanly.
+
 ## Version 17.6.0
 
 ### Work completed in this version
@@ -54,7 +58,7 @@
 ### Work completed in this version
 - Finalized five stage-specific atlases with 50 original models, 30 animation rows per stage, eight frames at 8 FPS, and transparent 2 px gutters.
 - Updated runtime routing and Service Worker cache for all five atlases and manifests.
-- Passed 10 Chrome gameplay entries across stages 1â€“5 on `file://` and local HTTP with zero console, page, or HTTP errors.
+- Passed 10 Chrome gameplay entries across stages 1Ã¢â‚¬â€œ5 on `file://` and local HTTP with zero console, page, or HTTP errors.
 - Built and CRC-verified the Itch archive.
 
 ### Current game status
@@ -68,7 +72,7 @@
 
 ### Work completed in this version
 - Fixed the syntax error that stopped the gameplay draw loop after entering a district.
-- Added four 10-row hero atlases with lossless WebP, 150Ã—150 cells, 2 px gutters, and row manifests.
+- Added four 10-row hero atlases with lossless WebP, 150Ãƒâ€”150 cells, 2 px gutters, and row manifests.
 - Kept manifest data in JavaScript for local-file and HTTP runtime compatibility.
 - Built and verified the Itch package only.
 
@@ -89,14 +93,14 @@
 
 ## Version 17.0.0
 
-- Seasonal 30 Ã— 8 city atlas and 8-frame UFO sheet.
+- Seasonal 30 Ãƒâ€” 8 city atlas and 8-frame UFO sheet.
 - Lossless Easter egg animation and permanent sprite sheet contract.
 - Hero action-sheet authoring and full enemy runtime migration remained follow-up work.
 
 ## v16.6.0
 
 - Adopted the permanent sprite-sheet standard and reusable build/validation toolkit.
-- Rebuilt guardian cells to 240 Ã— 240 px and enemy-rim/enemy-walk to 100 Ã— 100 px, all with transparent 1 px gutters and lossless WebP.
+- Rebuilt guardian cells to 240 Ãƒâ€” 240 px and enemy-rim/enemy-walk to 100 Ãƒâ€” 100 px, all with transparent 1 px gutters and lossless WebP.
 - Added 30 city objects with eight seasonal and powered states each, connected to the game clock.
 - Preserved procedural room generation and exclusions.
 - Regenerated and checked the Itch and Poki archives.
@@ -144,3 +148,4 @@ Packages: CyberMortem-v16.5.1-itch.zip and CyberMortem-Poki-v16.5.1.zip.
 - Preserved lossless RGBA WebP, 2px atlas gutters and the city object layout.
 - Local HTTP checks returned 200 for the game metadata and city atlas. Cloud Chrome could not access the Windows device loopback, so browser-console/visual verification is outstanding.
 - Poki release remains paused.
+
