@@ -1,4 +1,14 @@
-﻿## Version 18.0.0
+﻿## Version 20.0.0
+
+- Added recurring Daily Challenge Convergence Rifts that bring together all five enemy families and activate hero-specific abilities.
+- Kept selected-hero music across menu visits, fixed language navigation, localized hero prompts, and capped Rival Intel at one display per 30 seconds.
+- Rebuilt main menu action rows and added current v20 screenshots.
+- Added result card previews and share actions in Signal Lost and Score.
+- Cached world-object and collision work; local 48-enemy stress run averaged about 59 FPS with one 100 ms frame outlier.
+- Fixed the Itch archive manifest to include every runtime file required by the loader. Archive contents and service-worker version are 20.0.0.
+- Poki remains paused.
+
+## Version 18.0.0
 
 ### Work completed in this version
 - Validated all five enemy atlases against the 2px gutter and 4px safe-box protocol; manifests record passing validation and bottom-center anchoring.

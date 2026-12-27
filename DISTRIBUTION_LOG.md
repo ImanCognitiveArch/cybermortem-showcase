@@ -40,3 +40,11 @@ Private main and public showcase updated to v18.1.0. The Itch archive CyberMorte
 - Published source: private main; public showcase main.
 - Browser validation: local service and atlas HTTP 200 on project PC; cloud Chrome loopback unavailable. No console-clean claim.
 - Poki: paused.
+
+## Version 20.0.0
+
+- Local main contains the v20.0.0 game release and the Itch-only archive `CyberMortem-v20.0.0-itch.zip`.
+- Public showcase main is updated with v20.0.0 notes and current menu, Daily Challenge, HELP, and Score captures.
+- Browser loader verified with no missing HTTP resources. Local 48-enemy stress run averaged about 59 FPS after warm-up; one 100 ms frame outlier was measured.
+- Version and Service Worker cache are set to 20.0.0.
+- Poki package and `release/poki` remain paused.

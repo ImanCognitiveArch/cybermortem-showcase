@@ -1,8 +1,8 @@
-# CYBERMORTEM · Version 19.6.0
+# CYBERMORTEM · Version 20.0.0
 
 **A neon survival story of memory, resilience, and a changing year inside Neo-Eden.**
 
-[Play on itch.io](https://imancognitivearch.itch.io/cybermortem) · [Release notes](RELEASE_NOTES_v19.6.0.md)
+[Play on itch.io](https://imancognitivearch.itch.io/cybermortem) · [Release notes](RELEASE_NOTES_v20.0.0.md)
 
 ## One run. One year. Fifteen minutes.
 
@@ -12,7 +12,7 @@ Each run carries Neo-Eden through four seasons. Day and night turn every two min
 
 **Every player gets the same daily starting world.** Survive the 15-minute year, compare scores, share the result card, and replay that seed to improve your route.
 
-![Daily Challenge run in Neo-Eden](screenshots/v19.5.0-daily.png)
+![Daily Challenge run in Neo-Eden](screenshots/v20.0.0-daily.png)
 
 ## Four heroes. Four ways to change.
 
@@ -33,11 +33,10 @@ Groups use role-weighted steering: predicted pursuit, local separation, and obst
 ## Current game captures
 
 <div align="center">
-  <img src="screenshots/v19.6.0-menu.png" alt="Character and district selection in the current version" width="49%">
-  <img src="screenshots/v19.5.0-daily.png" alt="Daily Challenge during a run" width="49%">
-  <img src="screenshots/v19.6.0-help.png" alt="Hero stories and district scenes in HELP" width="49%">
-  <img src="screenshots/v19.6.0-trophies.png" alt="Trophy artwork and score thresholds" width="49%">
-  <img src="screenshots/v19.5.0-mobile-exit.png" alt="Mobile story ending with the full hero group visible" width="49%">
+  <img src="screenshots/v20.0.0-menu.png" alt="Character and district selection in the current version" width="49%">
+  <img src="screenshots/v20.0.0-daily.png" alt="Daily Challenge during a run" width="49%">
+  <img src="screenshots/v20.0.0-help.png" alt="Hero stories and district scenes in HELP" width="49%">
+  <img src="screenshots/v20.0.0-score.png" alt="Trophy artwork and score thresholds" width="49%">
 </div>
 
 ## Goals we’re measuring
@@ -47,21 +46,21 @@ Our first targets are **65% visitor-to-gameplay conversion** and **five minutes 
 <!-- release:start -->
 ## Latest Release & Version Log
 
-**v19.6.0**
+**v20.0.0**
 
-CYBERMORTEM v19.6.0 — First-Run Clarity & Combat Flow
+CYBERMORTEM v20.0.0 — Convergence Rifts
 
-A focused release for smoother opening combat, clearer navigation, and reliable daily rematches.
+This release fixes the missing runtime file in the Itch package and brings five enemy families together in the Daily Challenge.
 
-- Skip appears with the title cover rather than during game loading. Exit stays on one line; Enter District, Continue, and zoom controls have consistent, legible styling.
-- Removed repeated city-object work from the enemy update loop, capped active hostile hazards, and tuned Stage 1 shots with a readable ballistic arc and slower cadence.
-- Daily Challenge shows the date as YYYY/MM/DD. Result cards can replay the same seed and rules or copy the seed separately.
-- Upgrade choices use a compact mobile layout. Trophy art now uses the trophy sprite sheet and fits without an internal vertical scrollbar.
-- Bounded seasonal weather follows the in-game calendar. A share action uses the device share sheet where available and clipboard fallback elsewhere.
-- Removed the redundant Sound on overlay; audio remains configurable in Options.
-- Replaced the menu, Daily Challenge, HELP, and trophy gallery captures with fresh v19.6.0 Chrome screenshots.
+- Daily Challenge now opens recurring Convergence Rifts with all five factions, their stage attack patterns, an aerial rival, and the selected hero's signature ability.
+- Kept the selected hero's music across menu visits, returned the language picker to Options, localized the hero prompts, and limited Rival Intel to once every 30 seconds.
+- Reorganized the main menu and clarified the YYYY/MM/DD daily date.
+- Added a share card preview with run details and original hero or rival artwork to Signal Lost and Score.
+- Cached repeated world-object and collision work. A local 48-enemy browser stress run averaged 16.9 ms per frame after warm-up (about 59 FPS); the 95th-percentile frame was 16.8 ms. One 100 ms outlier occurred in the 10-second run. No browser errors or failed asset requests were recorded.
+- Corrected the Itch build manifest so it contains every runtime script and stylesheet required by the loader. The extracted archive passed its required-file and CRC/read checks.
+- Added current v20.0.0 Chrome captures for the menu, Daily Challenge, HELP, and Score.
 
-Enemy groups continue to use role-weighted steering with predicted pursuit, nearby-body separation, and obstacle-aware positioning. This is a custom formation model rather than textbook Boids; no game source is included in the showcase.
+Enemy groups continue to use role-weighted steering with predicted pursuit, nearby-body separation, and obstacle-aware positioning. This is a custom formation model rather than textbook Boids; no game source is included in the showcase. Poki remains paused.
 <!-- release:end -->
 
 Share today’s seed, invite a friend, and tell us what made Neo-Eden feel worth saving.
