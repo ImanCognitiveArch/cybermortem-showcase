@@ -12,4 +12,4 @@ This update sharpens the first minutes of a run and makes the interface more rel
 - **Share:** A native share action is available where supported, with a clipboard fallback.
 - **Audio control:** The redundant Sound on HUD button is removed; music remains configurable in Options.
 
-Tested in Chrome over the local HTTP server at 127.0.0.1:8080, including desktop and mobile viewports, cover Skip placement, daily replay with the same seed, trophy layout, and upgrade layout. Browser console and page errors were clear in the smoke run. Performance sampling after startup showed a 16.9 ms p95 frame interval over 300 frames with 49 enemies; one-off startup spikes remain excluded from that steady-state percentile.
+Tested in Chrome over the local HTTP server at 127.0.0.1:8080, including desktop and mobile viewports, cover Skip placement, daily replay with the same seed, trophy layout, and upgrade layout. Browser console and page errors were clear in the smoke run. Performance sampling after startup showed an 18.2 ms p95 frame interval over 300 frames with 49 enemies; one-off startup spikes remain excluded from that steady-state percentile.
